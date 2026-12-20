@@ -1,6 +1,6 @@
 # Mahziyar
 
-**Penetration tester, Next.js developer, and Linux app builder.** I build and review web apps with security in mind, and ship Rust desktop tools with automated tests and Linux release packages.
+**I build Next.js apps, review their security, and implement the fixes.** I also ship Rust desktop tools with automated tests and Linux release packages.
 
 [![Open to freelance work](https://img.shields.io/badge/Open_to-freelance_work-2ea44f)](#hire-me)
 
